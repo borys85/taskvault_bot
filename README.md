@@ -309,3 +309,4 @@ ALTER TABLE tasks ADD COLUMN category TEXT DEFAULT 'общая';
 ---
 
 **Приятного использования TaskVault Bot! 🚀**
+# taskvault_bot
